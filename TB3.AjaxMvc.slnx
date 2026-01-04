@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TB3.AjaxMvc.Database/TB3.AjaxMvc.Database.csproj" />
+  <Project Path="TB3.AjaxMvc/TB3.AjaxMvc.csproj" />
+</Solution>
